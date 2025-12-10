@@ -1,6 +1,6 @@
-# End-to-end-NLP
+# End-to-End-NLP
 
-[![CI](https://github.com/manav-ar/End-to-end-NLP/actions/workflows/python-package.yml/badge.svg)](https://github.com/manav-ar/End-to-end-NLP/actions) [![License](https://img.shields.io/badge/license-mit-blue.svg)](LICENSE) [![pre-commit.ci status](https://results.pre-commit.ci/badge/github/manav-ar/End-to-end-NLP/main.svg)](https://results.pre-commit.ci/)
+[![CI](https://github.com/manav-ar/End-to-End-NLP/actions/workflows/python-package.yml/badge.svg)](https://github.com/manav-ar/End-to-End-NLP/actions) [![License](https://img.shields.io/badge/license-mit-blue.svg)](LICENSE) [![pre-commit.ci status](https://results.pre-commit.ci/badge/github/manav-ar/End-to-End-NLP/main.svg)](https://results.pre-commit.ci/)
 
 **Created:** 2025-12-10
 
@@ -8,7 +8,7 @@
 A project uploaded using upload_projects_mega.sh
 
 ## Quick start
-- Clone: `git clone https://github.com/manav-ar/End-to-end-NLP.git`
+- Clone: `git clone https://github.com/manav-ar/End-to-End-NLP.git`
 - Branch: `main`
 
 ## Project structure (auto)
